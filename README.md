@@ -61,3 +61,9 @@ pytest
 ## Jak to działa
 
 Silnik sortowania jest generatorem: przy każdym kroku zwraca obiekt `KrokSortowania` (para porównywana, para zamieniana, kopia stanu tablicy, znacznik końca). Dzięki temu logika sortowania nie zależy od PyQt6 i można ją testować osobno. Wątek `QThread` odbiera kroki, odczekuje zadane opóźnienie i wysyła stan do interfejsu sygnałem `krok_wykonany`. Zatrzymanie działa kooperatywnie, przez flagę sprawdzaną w każdej iteracji.
+
+## Wizualizacja sortowania
+![Wizualizacja sortowania](Sortowanie_babelkowe_wizualizacja.png)
+
+## Porównanie sortowania bąbelkowego z sortowaniem koktajlowym
+![Porównanie sortowań](porownanie_babelkowe_koktajlowe.png)
